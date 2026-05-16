@@ -1,0 +1,13 @@
+import type { State } from "../core/state.js";
+import type { LogoStyle } from "./logo.js";
+export declare function printWelcome(model: string, cwd: string, state: State, logoStyle: LogoStyle): void;
+export declare function printHelp(): void;
+export declare function printAgentStart(name: string, task: string): void;
+export declare function printAgentDone(name: string, result: string): void;
+export declare function printAgentError(name: string, error: string): void;
+export declare function printResponse(text: string): void;
+export declare function printStatusBar(model: string, state: State): void;
+export declare function printError(msg: string): void;
+export declare function printSuccess(msg: string): void;
+export declare function printWarning(msg: string): void;
+export declare function printResult(state: State): void;

@@ -1,0 +1,27 @@
+{
+  "name": "autoclaw",
+  "version": "1.0.0",
+  "description": "Autonomous multi-agent AI coding assistant",
+  "type": "module",
+  "bin": {
+    "autoclaw": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "groq-sdk": "^0.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "author": "yjun"
+}

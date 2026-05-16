@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "koi-cli"
+version = "1.0.0"
+description = "AI coding agent for your terminal"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "yjun" }]
+dependencies = ["google-genai>=1.0.0"]
+
+[project.scripts]
+koi = "koi.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["koi"]
